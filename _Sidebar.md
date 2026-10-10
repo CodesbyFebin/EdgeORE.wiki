@@ -38,6 +38,7 @@
 - [Collect diagnostics without leaking secrets](Diagnostics)
 - [Design customer-funded SOL contribution jobs](Sol-Service-Model)
 - [Specify escrow before writing a program](Escrow-Design)
+- [Settlement program status](Settlement-Status)
 - [Use attestation for the claim it can support](Attestation)
 - [Evaluate federated learning and data contribution](Federated-Learning)
 - [Bound mesh networking and agent hosting](Mesh-Agent-Hosting)
