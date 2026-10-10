@@ -1,4 +1,5 @@
 # EdgeORE Wiki
+<img width="2172" height="724" alt="image" src="https://github.com/user-attachments/assets/c764dacf-ca30-4604-a247-64a811b4d0ec" />
 
 **Your Edge. Your AI. Your Proof.**
 
