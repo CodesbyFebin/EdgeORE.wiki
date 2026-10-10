@@ -1,7 +1,7 @@
 # EdgeORE Wiki
-<img width="2172" height="724" alt="image" src="https://github.com/user-attachments/assets/c764dacf-ca30-4604-a247-64a811b4d0ec" />
+<img width="1024" height="1536" alt="image" src="https://github.com/user-attachments/assets/ec7cd3c8-4421-4229-8ba7-bb5b7da5c6ac" />
 
-**Your Edge. Your AI. Your Proof.**
+Your Edge. Your AI. Your Proof.**
 
 Detailed guidance for the native Kotlin / Jetpack Compose Android review candidate: wallet boundaries, exact-message review, durable operations, portable receipts and infrastructure you own.
 
