@@ -1,25 +1,31 @@
 # EdgeORE Wiki
-<img width="1024" height="1536" alt="image" src="https://github.com/user-attachments/assets/ec7cd3c8-4421-4229-8ba7-bb5b7da5c6ac" />
 
-Your Edge. Your AI. Your Proof.**
+![EdgeORE banner](https://raw.githubusercontent.com/CodesbyFebin/EdgeORE/main/docs/assets/banner.webp)
 
-Detailed guidance for the native Kotlin / Jetpack Compose Android review candidate: wallet boundaries, exact-message review, durable operations, portable receipts and infrastructure you own.
+EdgeORE is a non-custodial Android ORE v3 client for Solana Mobile, built in Kotlin and Jetpack Compose by CodesbyFebin.
 
-Start with [Qualification updates](Qualification-Updates). The app is a debug-signed, devnet review candidate. Roadmap chapters are designs, not deployed services. There is no earnings guarantee, ORE mining or production certification.
+## Current build: 0.1.0-clockin
 
-[Android source](https://github.com/CodesbyFebin/EdgeORE) · [Hosted APK preview](https://appetize.io/app/l63ubf6tbb4fei2fpezkz5fvla) · [Repository evidence](https://github.com/CodesbyFebin/EdgeORE/tree/main/evidence)
+- **Screens:** Home · AI · ZK Proof · Settings. Settings holds Receipts, Storage and Nodes.
+- **Networks:** one network selector drives the wallet, balances and ORE card. Devnet is the default.
+- **ORE v3 deploy:** pick squares, then review the exact message, sign in your Mobile Wallet Adapter wallet, and submit once, with no resend. Mainnet is opt-in: each deploy is capped at 0.01 SOL and needs the real-SOL risk tick.
+- **Receipts:** each action gets a receipt signed with an Android Keystore key. The receipt checker verifies the integrity of signed receipt contents.
+- **AI:** no model is bundled. It shows "Model not loaded" until you connect a host you own or download an allowlisted model.
+- **ZK Proof:** "Prover not configured".
+- **Signing:** release APKs are signed with certificate SHA-256 `c2279fb0357bd3b78e577d57b93d5d9af273fb03191264811b6e3696165e62d2` (see [Release verification](Release-Verification)).
 
-## Current build (0.1.0-clockin)
+EdgeORE does not promise rewards or income, and deployed SOL may be lost. It's a hackathon build, provided as is, and not affiliated with Regolith Labs or Solana Mobile.
 
-Wallet-signed ORE v3 deploys (mainnet opt-in, capped at 0.01 SOL per deploy, real-SOL risk tick), exact-message review, single submit and Keystore-signed receipts. No rewards or income are promised. Website and user docs: [codesbyfebin.github.io/EdgeORE](https://codesbyfebin.github.io/EdgeORE/).
+**Links:** [Website](https://codesbyfebin.github.io/EdgeORE/) · [User docs](https://codesbyfebin.github.io/EdgeORE/docs/) · [Releases](https://github.com/CodesbyFebin/EdgeORE/releases) · [Source](https://github.com/CodesbyFebin/EdgeORE) · [Repository docs](https://github.com/CodesbyFebin/EdgeORE/tree/main/docs)
 
-- [FAQ](FAQ) · [Architecture](Architecture) · [Build & test](Build-and-Test) · [Release verification](Release-Verification)
+Wiki pages: [FAQ](FAQ) · [Architecture](Architecture) · [Build & test](Build-and-Test) · [Release verification](Release-Verification)
+
+Some handbook chapters below describe earlier review candidates. Each one says which build it covers.
 
 ## Complete handbook
 
 1. [The EdgeORE handbook](Welcome)
 2. [Read the evidence ledger](Evidence-Ledger)
-3. [Use the hosted Android preview](Hosted-Preview)
 4. [Clone and pin the Android source](Source-Identity)
 5. [Prepare the Android build environment](Android-Setup)
 6. [Run and preserve qualification gates](Qualification)

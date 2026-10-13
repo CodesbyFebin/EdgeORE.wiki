@@ -11,7 +11,6 @@
 
 - [The EdgeORE handbook](Welcome)
 - [Read the evidence ledger](Evidence-Ledger)
-- [Use the hosted Android preview](Hosted-Preview)
 - [Clone and pin the Android source](Source-Identity)
 - [Prepare the Android build environment](Android-Setup)
 - [Run and preserve qualification gates](Qualification)
