@@ -9,6 +9,12 @@ Start with [Qualification updates](Qualification-Updates). The app is a debug-si
 
 [Android source](https://github.com/CodesbyFebin/EdgeORE) · [Hosted APK preview](https://appetize.io/app/l63ubf6tbb4fei2fpezkz5fvla) · [Repository evidence](https://github.com/CodesbyFebin/EdgeORE/tree/main/evidence)
 
+## Current build (0.1.0-clockin)
+
+Wallet-signed ORE v3 deploys (mainnet opt-in, capped at 0.01 SOL per deploy, real-SOL risk tick), exact-message review, single submit and Keystore-signed receipts. No rewards or income are promised. Website and user docs: [codesbyfebin.github.io/EdgeORE](https://codesbyfebin.github.io/EdgeORE/).
+
+- [FAQ](FAQ) · [Architecture](Architecture) · [Build & test](Build-and-Test) · [Release verification](Release-Verification)
+
 ## Complete handbook
 
 1. [The EdgeORE handbook](Welcome)

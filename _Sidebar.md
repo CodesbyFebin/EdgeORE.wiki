@@ -2,6 +2,11 @@
 
 [Home](Home)
 
+- [FAQ](FAQ)
+- [Architecture](Architecture)
+- [Build & test](Build-and-Test)
+- [Release verification](Release-Verification)
+
 [Qualification updates](Qualification-Updates)
 
 - [The EdgeORE handbook](Welcome)
